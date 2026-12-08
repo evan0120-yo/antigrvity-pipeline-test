@@ -7,3 +7,4 @@
 ## 驗收條件
 執行以下指令，必須回傳 exit code 0：
 `grep -F "[001] Pipeline 閉環測試成功" log.txt`
+<!-- completed: 2026-12-08T17:25:01Z -->
